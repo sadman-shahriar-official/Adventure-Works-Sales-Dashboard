@@ -24,7 +24,6 @@ A sales analytics dashboard built in Power BI using Microsoft's Adventure Works 
 2. Open it in Power BI Desktop (free from Microsoft)
 3. The data is stored inside the file, so no refresh is needed
 
-You can also flip through `Adventure_Works_Dashboard.pdf` to see every page without opening Power BI.
 
 ## About the data
 
