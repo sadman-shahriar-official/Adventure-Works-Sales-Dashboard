@@ -17,7 +17,6 @@ A sales analytics dashboard built in Power BI using Microsoft's Adventure Works 
 ![Customer Detail](screenshots/04-customer-detail.png)
 ![Key Influence](screenshots/05-key-influence.png)
 ![Decomposition Tree](screenshots/06-decomposition-tree.png)
-![Category Tooltip](screenshots/07-category-tooltip.png)
 
 ## How to view it
 
